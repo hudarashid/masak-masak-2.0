@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:16.3
+    restart: always
+    environment:
+      - POSTGRES_DB=${COMPOSE_POSTGRES_DB}
+      - POSTGRES_USER=${COMPOSE_POSTGRES_USER}
+      - POSTGRES_PASSWORD=${COMPOSE_POSTGRES_PASSWORD}
+    ports: 
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  masak_masak_app:
+    build: .
+    image: masak_masak_app:latest
+    ports:
+      - "8000:8000"
+    command: ["sh", "entrypoint.sh"]
+    environment:
+      - DJANGO_SUPERUSER_EMAIL=${COMPOSE_DJANGO_SUPERUSER_EMAIL}
+      - DJANGO_SUPERUSER_PASSWORD=${COMPOSE_DJANGO_SUPERUSER_PASSWORD}
+    depends_on:
+    - db
+
+volumes:
+  postgres_data:

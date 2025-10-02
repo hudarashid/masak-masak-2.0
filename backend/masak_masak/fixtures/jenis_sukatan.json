@@ -1,0 +1,173 @@
+[
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 1,
+    "fields": {
+      "name": "ulas",
+      "created_at": "2024-10-10T20:05:14.889Z",
+      "updated_at": "2024-10-10T20:05:14.889Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 2,
+    "fields": {
+      "name": "cawan",
+      "created_at": "2024-10-10T20:05:21.719Z",
+      "updated_at": "2024-10-10T20:05:21.719Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 3,
+    "fields": {
+      "name": "biji",
+      "created_at": "2024-10-13T20:19:46.612Z",
+      "updated_at": "2024-10-13T20:19:46.612Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 4,
+    "fields": {
+      "name": "sudu besar",
+      "created_at": "2024-10-13T20:20:24.906Z",
+      "updated_at": "2024-10-13T20:20:24.906Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 5,
+    "fields": {
+      "name": "ekor",
+      "created_at": "2024-10-13T20:20:44.412Z",
+      "updated_at": "2024-10-13T20:20:44.413Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 6,
+    "fields": {
+      "name": "tangkai",
+      "created_at": "2024-10-28T21:00:44.717Z",
+      "updated_at": "2024-10-28T21:00:44.717Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 7,
+    "fields": {
+      "name": "ketul",
+      "created_at": "2024-10-28T21:01:23.905Z",
+      "updated_at": "2024-10-28T21:01:23.905Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 8,
+    "fields": {
+      "name": "ikat",
+      "created_at": "2024-10-28T21:01:46.865Z",
+      "updated_at": "2024-10-28T21:01:46.865Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 9,
+    "fields": {
+      "name": "inci",
+      "created_at": "2024-10-28T21:02:10.567Z",
+      "updated_at": "2024-10-28T21:02:10.567Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 10,
+    "fields": {
+      "name": "sudu kecil",
+      "created_at": "2024-10-28T21:02:30.582Z",
+      "updated_at": "2024-10-28T21:02:30.582Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 11,
+    "fields": {
+      "name": "helai",
+      "created_at": "2024-10-28T21:21:24.994Z",
+      "updated_at": "2024-10-28T21:21:24.994Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 12,
+    "fields": {
+      "name": "keping",
+      "created_at": "2024-10-28T22:02:41.376Z",
+      "updated_at": "2024-10-28T22:02:41.376Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 13,
+    "fields": {
+      "name": "mangkuk",
+      "created_at": "2024-12-25T17:27:58.887Z",
+      "updated_at": "2025-01-05T17:14:57.961Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 14,
+    "fields": {
+      "name": "bungkus",
+      "created_at": "2025-01-05T17:14:47.375Z",
+      "updated_at": "2025-01-05T17:14:47.375Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 15,
+    "fields": {
+      "name": "kiub",
+      "created_at": "2025-01-05T17:20:48.074Z",
+      "updated_at": "2025-01-05T17:20:48.074Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 16,
+    "fields": {
+      "name": "batang",
+      "created_at": "2025-01-05T18:07:42.460Z",
+      "updated_at": "2025-01-05T18:07:42.460Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 17,
+    "fields": {
+      "name": "kuntum",
+      "created_at": "2025-01-05T18:08:39.736Z",
+      "updated_at": "2025-01-05T18:08:39.736Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 18,
+    "fields": {
+      "name": "gram",
+      "created_at": "2025-01-05T18:10:07.360Z",
+      "updated_at": "2025-01-05T18:10:07.360Z"
+    }
+  },
+  {
+    "model": "masak_masak.jenissukatan",
+    "pk": 19,
+    "fields": {
+      "name": "pokok",
+      "created_at": "2025-01-18T12:46:00.312Z",
+      "updated_at": "2025-01-18T12:46:00.312Z"
+    }
+  }
+]

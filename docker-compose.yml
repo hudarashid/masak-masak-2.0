@@ -1,0 +1,38 @@
+name: masak-masak
+services:
+  db:
+    image: postgres:16.3
+    restart: always
+    environment:
+      - POSTGRES_DB=${COMPOSE_POSTGRES_DB}
+      - POSTGRES_USER=${COMPOSE_POSTGRES_USER}
+      - POSTGRES_PASSWORD=${COMPOSE_POSTGRES_PASSWORD}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  masakmasakapp:
+    build: ./backend
+    image: masakmasakapp:latest
+    ports:
+      - "8000:8000"
+    command: ["sh", "entrypoint.sh"]
+    env_file: ./backend/.env
+    environment:
+      - DJANGO_SUPERUSER_EMAIL=${COMPOSE_DJANGO_SUPERUSER_EMAIL}
+      - DJANGO_SUPERUSER_PASSWORD=${COMPOSE_DJANGO_SUPERUSER_PASSWORD}
+    depends_on:
+      - db
+
+  masakmasakfe:
+    build: ./frontend
+    image: masakmasakfe:latest
+    ports:
+      - "3000:3000"
+    env_file: ./frontend/.env.local
+    depends_on:
+      - masakmasakapp
+
+volumes:
+  postgres_data:

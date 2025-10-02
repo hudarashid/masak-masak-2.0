@@ -1,0 +1,38 @@
+{
+  "name": "next_masak_masak",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@chakra-ui/cli": "^3.27.0",
+    "@chakra-ui/react": "^3.26.0",
+    "@emotion/react": "^11.14.0",
+    "@hookform/resolvers": "^3.10.0",
+    "@tanstack/react-query": "^5.87.4",
+    "axios": "^1.12.2",
+    "next": "^15.5.3",
+    "next-themes": "^0.4.6",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-hook-form": "^7.62.0",
+    "react-icons": "^5.5.0",
+    "use-debounce": "^10.0.6",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.14",
+    "@types/react": "^18.3.24",
+    "@types/react-dom": "^18.3.7",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "15.0.0",
+    "postcss": "^8.5.6",
+    "prettier": "3.3.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.9.2"
+  }
+}

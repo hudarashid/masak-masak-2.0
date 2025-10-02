@@ -1,0 +1,122 @@
+[
+  {
+    "model": "masak_masak.resepi",
+    "pk": 1,
+    "fields": {
+      "name": "Nasi Goreng Kampung",
+      "punca": 2,
+      "punca_url": "https://www.youtube.com/watch?v=096Za7YzggI&t=56s&ab_channel=CheNom",
+      "masakan": 1,
+      "jenis_diet": "Biasa",
+      "jenis_hidangan": "Hidangan Utama",
+      "saiz_hidangan": 2,
+      "created_at": "2024-10-28T21:07:58.021Z",
+      "updated_at": "2024-12-25T17:30:38.288Z"
+    }
+  },
+  {
+    "model": "masak_masak.resepi",
+    "pk": 2,
+    "fields": {
+      "name": "Kuih Seri Muka",
+      "punca": 1,
+      "punca_url": null,
+      "masakan": 3,
+      "jenis_diet": "Vegetarian",
+      "jenis_hidangan": "Kuih-Muih",
+      "saiz_hidangan": 4,
+      "created_at": "2024-10-28T21:41:56.353Z",
+      "updated_at": "2025-01-05T11:50:12.734Z"
+    }
+  },
+  {
+    "model": "masak_masak.resepi",
+    "pk": 3,
+    "fields": {
+      "name": "Ayam Masak Butter (Butter Chicken)",
+      "punca": 2,
+      "punca_url": "https://www.youtube.com/watch?v=defRABOz9pQ&ab_channel=CheNom",
+      "masakan": 4,
+      "jenis_diet": "Biasa",
+      "jenis_hidangan": "Lauk",
+      "saiz_hidangan": 3,
+      "created_at": "2024-10-28T21:51:57.722Z",
+      "updated_at": "2025-01-05T11:48:41.221Z"
+    }
+  },
+  {
+    "model": "masak_masak.resepi",
+    "pk": 4,
+    "fields": {
+      "name": "Daging Masak Hitam Berempah",
+      "punca": 2,
+      "punca_url": "https://www.youtube.com/watch?v=oaaEuEkIpbs&list=PLK22QEbZegHidw08qzgxkhMZt2fuXDcQD&ab_channel=CheNom",
+      "masakan": 5,
+      "jenis_diet": "Biasa",
+      "jenis_hidangan": "Lauk",
+      "saiz_hidangan": 4,
+      "created_at": "2024-12-25T17:20:45.391Z",
+      "updated_at": "2025-01-05T18:53:46.059Z"
+    }
+  },
+  {
+    "model": "masak_masak.resepi",
+    "pk": 5,
+    "fields": {
+      "name": "Tauhu Telur Masak Sayur Campur",
+      "punca": 2,
+      "punca_url": "https://www.youtube.com/watch?v=W-Bi7q4gS4c&ab_channel=CheNom",
+      "masakan": 6,
+      "jenis_diet": "Biasa",
+      "jenis_hidangan": "Lauk",
+      "saiz_hidangan": 4,
+      "created_at": "2024-12-25T17:28:40.103Z",
+      "updated_at": "2025-01-05T17:27:46.199Z"
+    }
+  },
+  {
+    "model": "masak_masak.resepi",
+    "pk": 6,
+    "fields": {
+      "name": "Nasi Goreng Belacan",
+      "punca": 3,
+      "punca_url": "https://www.instagram.com/p/CvL_YEMgqVW/",
+      "masakan": 1,
+      "jenis_diet": "Biasa",
+      "jenis_hidangan": "Hidangan Utama",
+      "saiz_hidangan": 2,
+      "created_at": "2025-01-05T19:32:23.207Z",
+      "updated_at": "2025-01-05T19:33:04.331Z"
+    }
+  },
+  {
+    "model": "masak_masak.resepi",
+    "pk": 7,
+    "fields": {
+      "name": "Maggi goreng basah",
+      "punca": 3,
+      "punca_url": "https://www.instagram.com/p/Co3wHHUAmbS/",
+      "masakan": 7,
+      "jenis_diet": "Biasa",
+      "jenis_hidangan": "Hidangan Utama",
+      "saiz_hidangan": 2,
+      "created_at": "2025-01-05T19:43:57.801Z",
+      "updated_at": "2025-01-05T19:43:57.801Z"
+    }
+  },
+  {
+    "model": "masak_masak.resepi",
+    "pk": 8,
+    "fields": {
+      "name": "Ayam Sos Tiram",
+      "punca": 2,
+      "punca_url": "https://www.youtube.com/watch?v=eDGYkbwAyCY&ab_channel=CheNom",
+      "masakan": 8,
+      "jenis_diet": "Biasa",
+      "jenis_hidangan": "Lauk",
+      "saiz_hidangan": 4,
+      "created_at": "2025-01-18T12:48:06.445Z",
+      "updated_at": "2025-01-18T12:48:06.445Z"
+    }
+  }
+]

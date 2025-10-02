@@ -1,0 +1,783 @@
+[
+  {
+    "model": "masak_masak.bahan",
+    "pk": 1,
+    "fields": {
+      "name": "Bawang merah kecil",
+      "hash_value": "29b3f26716407fe5f05be1895f1bcdea44422228b2d6ad8c8d7dd45a07f21f4b",
+      "description": "",
+      "created_at": "2024-10-10T20:04:54.241Z",
+      "updated_at": "2025-01-04T21:34:26.994Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 2,
+    "fields": {
+      "name": "Nasi",
+      "hash_value": "ca26e500b10aaee98322c440dcfbe189cf3b49612e3e04521b00de039c37a186",
+      "description": "",
+      "created_at": "2024-10-10T20:05:05.758Z",
+      "updated_at": "2025-01-04T21:34:26.996Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 3,
+    "fields": {
+      "name": "Bawang putih",
+      "hash_value": "77358374f2159ce30b9da6b729a5c29d1c26fd10d22232c78c25f4697c260371",
+      "description": "",
+      "created_at": "2024-10-13T20:19:59.049Z",
+      "updated_at": "2025-01-04T21:34:26.906Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 4,
+    "fields": {
+      "name": "Rempah kari daging",
+      "hash_value": "8c167c131a0d97d175eb3cf36b6d79206076d4df2f20b7ec6f416212f9c52f8f",
+      "description": "",
+      "created_at": "2024-10-13T20:20:15.284Z",
+      "updated_at": "2025-01-04T21:34:26.913Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 5,
+    "fields": {
+      "name": "Ayam",
+      "hash_value": "c5792ced259460dd0527dcaf3e1dc1b2c0b581b1e910974460262cb351485da9",
+      "description": "",
+      "created_at": "2024-10-13T20:20:38.797Z",
+      "updated_at": "2025-01-04T21:34:26.915Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 7,
+    "fields": {
+      "name": "Ikan bilis",
+      "hash_value": "5bf06638237b07ec8230f14dfe42e2abc9adf57cad841493b8a1d54d8de8d2bc",
+      "description": "",
+      "created_at": "2024-10-15T19:40:11.879Z",
+      "updated_at": "2025-01-04T21:34:26.918Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 8,
+    "fields": {
+      "name": "Kangkung",
+      "hash_value": "bf2a0236b40765c7bce959d44aca044d93aa11946588c797859409c1ce7cce1e",
+      "description": "",
+      "created_at": "2024-10-15T19:40:17.528Z",
+      "updated_at": "2025-01-04T21:34:26.921Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 9,
+    "fields": {
+      "name": "Cili padi",
+      "hash_value": "c07be1fd9a82c66d9449d5eb8bcd5ceb8d764477d4de5280c58d38ad11d1ad0d",
+      "description": "",
+      "created_at": "2024-10-15T19:40:22.252Z",
+      "updated_at": "2025-01-04T21:34:26.923Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 10,
+    "fields": {
+      "name": "Belacan",
+      "hash_value": "547c43452f6028602a40457c23344f07cfaabe74e41295db11e2e895b92294ae",
+      "description": "",
+      "created_at": "2024-10-15T19:40:33.943Z",
+      "updated_at": "2025-01-04T21:34:26.926Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 11,
+    "fields": {
+      "name": "Telur",
+      "hash_value": "20c4318e5f62e56b6d19586865d866d46729076aa4ea05e446c9b6008ed5f575",
+      "description": "",
+      "created_at": "2024-10-15T19:40:38.713Z",
+      "updated_at": "2025-01-04T21:34:27.002Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 12,
+    "fields": {
+      "name": "Kicap manis",
+      "hash_value": "9814da7d0a2671dc5b4fdc2de9449a313cc6ec404ab570228cdd5d53a42151c2",
+      "description": "",
+      "created_at": "2024-10-15T19:40:54.821Z",
+      "updated_at": "2025-01-04T21:34:26.928Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 13,
+    "fields": {
+      "name": "Garam",
+      "hash_value": "e219d2bba4f0405b555ec7be9fdcd525db64a6af4f8ee9d14c36cf2051d38327",
+      "description": "",
+      "created_at": "2024-10-15T19:41:06.494Z",
+      "updated_at": "2025-01-04T21:34:26.931Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 14,
+    "fields": {
+      "name": "Sambal belacan",
+      "hash_value": "38cf72211da9ca172441729c13c43501af80ac71dc474be74c3a126f2fb4afdb",
+      "description": "",
+      "created_at": "2024-10-15T19:41:26.874Z",
+      "updated_at": "2025-01-04T21:34:26.934Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 15,
+    "fields": {
+      "name": "Cili merah",
+      "hash_value": "fce244c7320cef4e18e567eb13ff642c8371388d76c669b2ad30b0e5a59839f9",
+      "description": "",
+      "created_at": "2024-10-15T19:41:35.526Z",
+      "updated_at": "2025-01-04T21:34:26.936Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 16,
+    "fields": {
+      "name": "Timun",
+      "hash_value": "143bb3d3d79cd75b0a4f5ca911266d85f10c013c6588ce81dbafabaa3d496a85",
+      "description": "",
+      "created_at": "2024-10-15T19:41:39.567Z",
+      "updated_at": "2025-01-04T21:34:26.938Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 17,
+    "fields": {
+      "name": "Bawang merah besar",
+      "hash_value": "282039a140555c29599f0fc7759e37d909b036f9f2d5029bad368953e468e827",
+      "description": "",
+      "created_at": "2024-10-28T21:00:28.530Z",
+      "updated_at": "2025-01-04T21:34:26.941Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 18,
+    "fields": {
+      "name": "Isi ayam",
+      "hash_value": "b767221a497fb8d9f84011459291cb1514ab9c80e944122af833be9424972135",
+      "description": "",
+      "created_at": "2024-10-28T21:01:16.267Z",
+      "updated_at": "2025-01-04T21:34:26.943Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 19,
+    "fields": {
+      "name": "Ikan bilis goreng",
+      "hash_value": "63d9743022f55ab5d23eb9cdbe896a0329fc8beaffcf403acc2c96898655695f",
+      "description": "",
+      "created_at": "2024-10-28T21:07:47.098Z",
+      "updated_at": "2025-01-04T21:34:26.946Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 20,
+    "fields": {
+      "name": "Beras pulut",
+      "hash_value": "eeda1fe0c222489fa313c2349009baf9d2c39c509e90bf240bc0b4dbe741b56b",
+      "description": "",
+      "created_at": "2024-10-28T21:20:26.311Z",
+      "updated_at": "2025-01-04T21:34:26.948Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 21,
+    "fields": {
+      "name": "Santan",
+      "hash_value": "b88999f553c35f7632306d994f2a6d4b48adf41aa985bdf8f0eec008d508ea27",
+      "description": "",
+      "created_at": "2024-10-28T21:20:53.300Z",
+      "updated_at": "2025-01-04T21:34:26.950Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 22,
+    "fields": {
+      "name": "Daun pandan",
+      "hash_value": "fb2e0a01774871d92a74a6cf7b80077df96ba16b005da86f3d09a5ceaf68f9d4",
+      "description": "",
+      "created_at": "2024-10-28T21:21:15.592Z",
+      "updated_at": "2025-01-04T21:34:26.953Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 23,
+    "fields": {
+      "name": "Gula",
+      "hash_value": "644d1c468f75d6a86e2f8d7f84166585b2ee596f01cea515ed66c0277b66a27f",
+      "description": "",
+      "created_at": "2024-10-28T21:21:53.796Z",
+      "updated_at": "2025-01-04T21:34:26.955Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 24,
+    "fields": {
+      "name": "Pewarna hijau",
+      "hash_value": "b8865a25c10484bcc0a9dae335809a2753220e4f750f8e5a1577be4594bdce61",
+      "description": "",
+      "created_at": "2024-10-28T21:23:16.506Z",
+      "updated_at": "2025-01-04T21:34:26.957Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 25,
+    "fields": {
+      "name": "Tepung gandum",
+      "hash_value": "58232e76eea45f5362bf513b56d11ee975fadd5afc01b5678a1dfffb66fd002a",
+      "description": "",
+      "created_at": "2024-10-28T21:33:24.328Z",
+      "updated_at": "2025-01-04T21:34:26.960Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 26,
+    "fields": {
+      "name": "Tepung jagung",
+      "hash_value": "0b7bf85cf6a1b95fe84e9f33a0141b06a78ec6d9d9fd5e0fcc2d2e974eed0435",
+      "description": "",
+      "created_at": "2024-10-28T21:33:44.892Z",
+      "updated_at": "2025-01-04T21:34:26.963Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 27,
+    "fields": {
+      "name": "Mentega",
+      "hash_value": "e4edfc2da17e3769821e36d6337c66495e3890461f4a81973ea22af5d22d1902",
+      "description": "",
+      "created_at": "2024-10-28T21:46:05.267Z",
+      "updated_at": "2025-01-04T21:34:26.965Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 28,
+    "fields": {
+      "name": "Bawang holland",
+      "hash_value": "4dba538dd6830b494d228a2eae8edbb0dcb0a1e3fbcfeea3aef7a80c31d91cdc",
+      "description": "",
+      "created_at": "2024-10-28T21:46:34.332Z",
+      "updated_at": "2025-01-04T21:34:26.968Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 29,
+    "fields": {
+      "name": "Daun kari",
+      "hash_value": "f57a9f7d327accc80a13baceee511a4254dde3eb8352646e1292259c405c6cc9",
+      "description": "",
+      "created_at": "2024-10-28T21:46:50.688Z",
+      "updated_at": "2025-01-04T21:34:26.970Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 30,
+    "fields": {
+      "name": "Susu cair",
+      "hash_value": "cabaefd9dabd45d9f9cccb25ff5caf051220d63c764ce9de8824f7963ceae79d",
+      "description": "",
+      "created_at": "2024-10-28T21:47:23.357Z",
+      "updated_at": "2025-01-04T21:34:26.973Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 31,
+    "fields": {
+      "name": "Serbuk lada hitam",
+      "hash_value": "4656aacb7904115c053e28456ecba274a308ad9c89fbe7a9905450c93eea457d",
+      "description": "",
+      "created_at": "2024-10-28T21:48:29.017Z",
+      "updated_at": "2025-01-04T21:34:26.975Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 32,
+    "fields": {
+      "name": "Serbuk lada putih",
+      "hash_value": "c6e77ebc0ac2bd58e7d8855e2d66857d02d329ad8fcd2583deade9081d8f6958",
+      "description": "",
+      "created_at": "2024-10-28T21:48:55.384Z",
+      "updated_at": "2025-01-04T21:34:26.978Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 33,
+    "fields": {
+      "name": "Serbuk seasoning",
+      "hash_value": "fc9dfee48f1047eda29388d17db031dece82f8d3dfcd6f5877b9cba54b17422e",
+      "description": "",
+      "created_at": "2024-10-28T21:49:49.556Z",
+      "updated_at": "2025-01-04T21:34:26.980Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 34,
+    "fields": {
+      "name": "Tepung salutan",
+      "hash_value": "a7423f962d9e6adf82deb9a9ca680f95825ec2e10003fb98782da52c7fe6a0e8",
+      "description": "",
+      "created_at": "2024-10-28T21:58:22.096Z",
+      "updated_at": "2025-01-04T21:34:26.983Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 35,
+    "fields": {
+      "name": "Keju cheddar",
+      "hash_value": "6563cfd2c4370a184058ad5e1b676d3550035128602aacb2ea0f86c77abd7dd3",
+      "description": "",
+      "created_at": "2024-10-28T22:02:33.330Z",
+      "updated_at": "2025-01-04T21:34:26.986Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 36,
+    "fields": {
+      "name": "Halia",
+      "hash_value": "f58db8b48fb7b12df376305b82d8f522802ddea0bf6dec44a0e460a63ca05c23",
+      "description": "",
+      "created_at": "2024-12-25T17:18:43.658Z",
+      "updated_at": "2025-01-04T21:34:26.999Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 37,
+    "fields": {
+      "name": "Cili kering",
+      "hash_value": "0eb5506817a16aa2e6e4926b25265a3318692b1be809a57025ad4b28853c6146",
+      "description": "",
+      "created_at": "2024-12-25T17:19:21.506Z",
+      "updated_at": "2025-01-04T21:34:26.988Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 38,
+    "fields": {
+      "name": "Bawang besar",
+      "hash_value": "4b2cd29716229f7a8416d5ccc32fbaa6312f51991b8d097bf68840e056ec25db",
+      "description": "",
+      "created_at": "2024-12-25T17:26:55.289Z",
+      "updated_at": "2025-01-04T21:34:26.991Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 47,
+    "fields": {
+      "name": "Cili",
+      "hash_value": "9dc15421cc4cf98083fbd028350fa6509d8c859e643902b49b28a2f503717e9e",
+      "description": "",
+      "created_at": "2025-01-04T21:36:16.962Z",
+      "updated_at": "2025-01-04T21:36:16.962Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 49,
+    "fields": {
+      "name": "Tauhu telur",
+      "hash_value": "16d09ba834f10f22d242e382ba64f484aaf0c916ce04292a7873b64c960edc89",
+      "description": "",
+      "created_at": "2025-01-05T17:14:34.021Z",
+      "updated_at": "2025-01-05T17:14:34.021Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 50,
+    "fields": {
+      "name": "Air",
+      "hash_value": "9fe430e5274621be518924ed90d2355f39eeb1d4d98fb00ea0022f3a26ba5595",
+      "description": "",
+      "created_at": "2025-01-05T17:15:45.514Z",
+      "updated_at": "2025-01-05T17:15:45.514Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 51,
+    "fields": {
+      "name": "Minyak masak",
+      "hash_value": "3311113a8cc825234a3767ce538f6c529f78db46220b36edfabaed5b6c83bf63",
+      "description": "",
+      "created_at": "2025-01-05T17:16:23.597Z",
+      "updated_at": "2025-01-05T17:16:23.597Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 52,
+    "fields": {
+      "name": "Daun bawang",
+      "hash_value": "53986e044b362aa182e75ca586db42b71463e5f4db2f76affcafb8091e5f1100",
+      "description": "",
+      "created_at": "2025-01-05T17:17:23.215Z",
+      "updated_at": "2025-01-05T17:17:23.215Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 53,
+    "fields": {
+      "name": "Sos tiram",
+      "hash_value": "03709339ee376d61214534bd70ff78e2a20bd4f7bc77c19167d86a83a52c1615",
+      "description": "",
+      "created_at": "2025-01-05T17:17:40.903Z",
+      "updated_at": "2025-01-05T17:17:40.903Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 54,
+    "fields": {
+      "name": "Lobak merah",
+      "hash_value": "394ba944a7261dee496f7c06e329b2bd53a1c0836d9e06fc0d8d16b46a008cea",
+      "description": "",
+      "created_at": "2025-01-05T17:18:01.668Z",
+      "updated_at": "2025-01-05T17:18:01.668Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 55,
+    "fields": {
+      "name": "Cendawan shitake",
+      "hash_value": "ab5e2a134d7c1fd5fcdb6284ac1e93eef389f19a44de9443c233ff1989b10495",
+      "description": "",
+      "created_at": "2025-01-05T17:18:54.071Z",
+      "updated_at": "2025-01-05T17:18:54.071Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 56,
+    "fields": {
+      "name": "Cendawan shimeji",
+      "hash_value": "f1b7a2ef2d57bcbfa33d69ae07677c1a6245d54c7c329084fea835cd24858c3d",
+      "description": "",
+      "created_at": "2025-01-05T17:19:21.355Z",
+      "updated_at": "2025-01-05T17:19:21.355Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 57,
+    "fields": {
+      "name": "Kiub pati ayam",
+      "hash_value": "9948e5915d19ee210b9139c14c65488e5ac56ed10189bcd96a9d921d45878d42",
+      "description": "",
+      "created_at": "2025-01-05T17:20:34.871Z",
+      "updated_at": "2025-01-05T17:20:34.871Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 58,
+    "fields": {
+      "name": "Brokoli",
+      "hash_value": "604e33dc4a4f0577d60628f90241d8f0cc6eabeb7f386ad16a7b76758b0fa388",
+      "description": "",
+      "created_at": "2025-01-05T17:21:10.952Z",
+      "updated_at": "2025-01-05T17:21:10.952Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 59,
+    "fields": {
+      "name": "Kayu manis",
+      "hash_value": "f1a6f54a63b6ae76c631006e761b6078bae9da461adae3c80f70da28b52065bd",
+      "description": "",
+      "created_at": "2025-01-05T18:06:58.425Z",
+      "updated_at": "2025-01-05T18:06:58.425Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 60,
+    "fields": {
+      "name": "Bunga lawang",
+      "hash_value": "b5ae3238308411e03ea4afce8e09e1d1325ecebfbc162f5c0bafc599760705a8",
+      "description": "",
+      "created_at": "2025-01-05T18:08:27.293Z",
+      "updated_at": "2025-01-05T18:08:27.293Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 61,
+    "fields": {
+      "name": "Buah pelaga",
+      "hash_value": "c17999d37b005bbf1b3aa2ca12a26559877bc09f446ee9345c840accbfd52e25",
+      "description": "",
+      "created_at": "2025-01-05T18:08:52.214Z",
+      "updated_at": "2025-01-05T18:08:52.214Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 62,
+    "fields": {
+      "name": "Cengkih",
+      "hash_value": "5e5e4e33d125a37a5d6a2b6471514c2da09654b13c576cdd5fd355370c694aa1",
+      "description": "",
+      "created_at": "2025-01-05T18:09:21.672Z",
+      "updated_at": "2025-01-05T18:09:21.672Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 63,
+    "fields": {
+      "name": "Daging",
+      "hash_value": "5adc21da8cd6b95ab6fdc3f35d5e4a9fae72d3622863c2b0a8d4d97c46923e62",
+      "description": "",
+      "created_at": "2025-01-05T18:09:55.991Z",
+      "updated_at": "2025-01-05T18:09:55.991Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 64,
+    "fields": {
+      "name": "Serbuk jintan putih",
+      "hash_value": "4ee2631ffd1185dc86a4d89cef2b8d472012d8969210fd63c0ca15c9673f7006",
+      "description": "",
+      "created_at": "2025-01-05T18:11:16.016Z",
+      "updated_at": "2025-01-05T18:11:16.016Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 65,
+    "fields": {
+      "name": "Serbuk ketumbar",
+      "hash_value": "a1782bdc385dcc701cb63e5d7e6aac8765f5b2089b3a0ed899c02fb39027e4cb",
+      "description": "",
+      "created_at": "2025-01-05T18:11:44.863Z",
+      "updated_at": "2025-01-05T18:11:44.863Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 66,
+    "fields": {
+      "name": "Serbuk jintan manis",
+      "hash_value": "c5817320b525990bc5fdf260b1141f3a2d36dc4fd64830dd0a09779c234c0ab7",
+      "description": "",
+      "created_at": "2025-01-05T18:12:14.519Z",
+      "updated_at": "2025-01-05T18:12:14.519Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 67,
+    "fields": {
+      "name": "Minyak sapi",
+      "hash_value": "583170ac91cfd3ea2b4f21a76c41a3b78bd796bb2d5e0a26c87569c3f3075487",
+      "description": "",
+      "created_at": "2025-01-05T18:12:47.700Z",
+      "updated_at": "2025-01-05T18:12:47.700Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 68,
+    "fields": {
+      "name": "Serai",
+      "hash_value": "89dcf48060985a0324e8ff75ccaf026a68e168b0315517febb03a797c225b5c1",
+      "description": "",
+      "created_at": "2025-01-05T18:13:05.988Z",
+      "updated_at": "2025-01-05T18:13:05.988Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 69,
+    "fields": {
+      "name": "Tomato",
+      "hash_value": "5ed728c2fa5d767bc6c1ec6a732db1e37c343be46913e6498d340f7782691f14",
+      "description": "",
+      "created_at": "2025-01-05T18:22:16.651Z",
+      "updated_at": "2025-01-05T18:22:16.651Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 70,
+    "fields": {
+      "name": "Bawang goreng",
+      "hash_value": "b62420efba3020d218562a7d3b4f3b123bcffe8e5bf58382928958032528372e",
+      "description": "",
+      "created_at": "2025-01-05T18:24:06.574Z",
+      "updated_at": "2025-01-05T18:24:06.574Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 71,
+    "fields": {
+      "name": "Daun ketumbar",
+      "hash_value": "c910eb99639f067a6f1610ff24f83a67ffb0451ca9c0011df8350e97175324a1",
+      "description": "",
+      "created_at": "2025-01-05T18:24:35.813Z",
+      "updated_at": "2025-01-05T18:24:35.813Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 72,
+    "fields": {
+      "name": "Cili kisar",
+      "hash_value": "d418b131deec965c22e039a70ded4faacef15e77fdebda08086ba6c3c1e767b3",
+      "description": "",
+      "created_at": "2025-01-05T18:38:06.502Z",
+      "updated_at": "2025-01-05T18:38:06.502Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 73,
+    "fields": {
+      "name": "Fish cake",
+      "hash_value": "77a68a468c81691f7fc2da2ef7e537c221cc868b9d8eb6b495ef72496193bfc8",
+      "description": "",
+      "created_at": "2025-01-05T19:25:49.276Z",
+      "updated_at": "2025-01-05T19:25:49.276Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 74,
+    "fields": {
+      "name": "Sos ikan",
+      "hash_value": "6b3528fa7db010762fae969e0adec0379093f854bcfe9c9bf4eb3d8f32076487",
+      "description": "",
+      "created_at": "2025-01-05T19:29:46.853Z",
+      "updated_at": "2025-01-05T19:29:46.853Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 75,
+    "fields": {
+      "name": "Maggi",
+      "hash_value": "62e09dce1b452dd5732c042f8bc00aa504850513ff24aea097f3dab849337567",
+      "description": "",
+      "created_at": "2025-01-05T19:34:14.581Z",
+      "updated_at": "2025-01-05T19:34:14.581Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 76,
+    "fields": {
+      "name": "Udang",
+      "hash_value": "6094ad4f8c7dbeaa300fa83568dd4e326518099e0ca0af2c2f6f357b22fe1cef",
+      "description": "",
+      "created_at": "2025-01-05T19:35:17.308Z",
+      "updated_at": "2025-01-05T19:35:17.308Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 77,
+    "fields": {
+      "name": "Sotong",
+      "hash_value": "63e4971b8048753242d1a05ee77d790a0cbeca3acd777961e31a23e92e2e43a6",
+      "description": "",
+      "created_at": "2025-01-05T19:35:31.460Z",
+      "updated_at": "2025-01-05T19:35:31.460Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 78,
+    "fields": {
+      "name": "Cili sos",
+      "hash_value": "3d43711ef774ea19701a86f6bf12435ff53684ca5327dce5972236554a6fcaed",
+      "description": "",
+      "created_at": "2025-01-05T19:36:40.451Z",
+      "updated_at": "2025-01-05T19:36:40.451Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 79,
+    "fields": {
+      "name": "Daun sawi",
+      "hash_value": "fe6e84cd8418461f9a0061e6e7dfcd35461655c2d59d857c548c97b7e942215d",
+      "description": "",
+      "created_at": "2025-01-05T19:37:31.665Z",
+      "updated_at": "2025-01-05T19:37:31.665Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 80,
+    "fields": {
+      "name": "Kicap cair",
+      "hash_value": "ee70d7730b2666ec54d786266426d179b2418e8f2a5791d80cc077dead91ed99",
+      "description": "",
+      "created_at": "2025-01-18T12:44:05.113Z",
+      "updated_at": "2025-01-18T12:44:05.113Z"
+    }
+  },
+  {
+    "model": "masak_masak.bahan",
+    "pk": 81,
+    "fields": {
+      "name": "Lada sulah",
+      "hash_value": "013314319f69d9191190b90af3c629f49385b58901742b5e3b7fd0574d16ae22",
+      "description": "",
+      "created_at": "2025-01-18T12:46:30.084Z",
+      "updated_at": "2025-01-18T12:46:30.084Z"
+    }
+  }
+]
