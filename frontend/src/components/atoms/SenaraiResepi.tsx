@@ -2,9 +2,9 @@
 
 import { Text } from "@chakra-ui/react";
 
-import { ISenaraiResepi } from "../types/resepiTypes";
 import Resepi from "./Resepi";
 import ResepiLoadingCard from "./ResepiLoadingCard";
+import { ISenaraiResepi } from "@/app/types/resepiTypes";
 
 type ISenaraiResepiProp = {
   resepiList: ISenaraiResepi;

@@ -1,6 +1,6 @@
+import { IResepi } from "@/app/types/resepiTypes";
 import { CheckboxCard } from "@/components/ui/checkbox-card";
 import { CheckboxGroup, For, SimpleGrid, Text } from "@chakra-ui/react";
-import { IResepi } from "../types/resepiTypes";
 
 type IBahanBahanResepi = {
   data: IResepi;

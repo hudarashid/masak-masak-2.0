@@ -1,6 +1,6 @@
 "use client";
 
-import { IResepi } from "../types/resepiTypes";
+import { IResepi } from "@/app/types/resepiTypes";
 import ResepiButton from "./ResepiButton";
 import { Card } from "@chakra-ui/react";
 

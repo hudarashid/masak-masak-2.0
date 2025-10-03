@@ -6,7 +6,7 @@ import PopoverBahanBahan from "./PopoverBahanBahan";
 import SelectJenisHidangan from "./SelectJenisHidangan";
 import SearchResepiByName from "./SearchResepiByName";
 import { Dispatch, RefObject, SetStateAction } from "react";
-import { IBahan, ISenaraiResepi } from "../types/resepiTypes";
+import { IBahan, ISenaraiResepi } from "@/app/types/resepiTypes";
 
 type ISearchResepi = {
   state: {

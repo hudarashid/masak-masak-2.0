@@ -1,7 +1,7 @@
+import { IBahan } from "@/app/types/resepiTypes";
 import { CheckboxGroup, Fieldset, ScrollArea } from "@chakra-ui/react";
-import GridCheckBoxes from "../molecules/GridCheckBoxes";
-import { IBahan } from "../types/resepiTypes";
 import { SetStateAction } from "react";
+import GridCheckBoxes from "../molecules/GridCheckBoxes";
 
 type IBahanCheckBoxes = {
   inputValue: string[];

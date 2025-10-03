@@ -7,14 +7,15 @@ import { useParams, useRouter } from "next/navigation";
 import { formatSukatan, formatLabel } from "@/src/utils/formatSukatan";
 import { Stack, Text } from "@chakra-ui/react";
 
-import BackLink from "@/app/components/BackLink";
 import { useGetResepiById } from "@/src/hooks/useGetResepiById";
-import BahanBahanResepi from "@/app/components/BahanBahanResepi";
-import LangkahLangkahResepi from "@/app/components/LangkahLangkahResepi";
-import ResepiHeader from "@/app/components/ResepiHeader";
+
 import { useEffect } from "react";
 import { showToaster } from "@/src/utils/showToaster";
-import ResepiLoading from "@/app/components/ResepiLoading";
+import LangkahLangkahResepi from "@/src/components/atoms/LangkahLangkahResepi";
+import BahanBahanResepi from "@/src/components/atoms/BahanBahanResepi";
+import BackLink from "@/src/components/atoms/BackLink";
+import ResepiHeader from "@/src/components/atoms/ResepiHeader";
+import ResepiLoading from "@/src/components/atoms/ResepiLoading";
 
 export default function Resepi() {
   const params = useParams<{ id: string }>();

@@ -8,9 +8,9 @@ import {
 } from "@chakra-ui/react";
 import { Toaster } from "@/components/ui/toaster";
 import { ThemeProvider } from "next-themes";
-import Footer from "./components/Footer";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { useState } from "react";
+import Footer from "@/src/components/atoms/Footer";
 
 export default function RootLayout(props: { children: React.ReactNode }) {
   const [queryClient] = useState(() => new QueryClient());

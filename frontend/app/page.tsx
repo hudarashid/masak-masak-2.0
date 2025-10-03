@@ -3,8 +3,8 @@
 import { Heading, Text, Stack, Box } from "@chakra-ui/react";
 
 import { useSearchResepi } from "@/src/hooks/useSearchResepi";
-import SearchResepi from "./components/SearchResepi";
-import SenaraiResepi from "./components/SenaraiResepi";
+import SearchResepi from "@/src/components/atoms/SearchResepi";
+import SenaraiResepi from "@/src/components/atoms/SenaraiResepi";
 
 export default function Home() {
   const { state, method } = useSearchResepi();

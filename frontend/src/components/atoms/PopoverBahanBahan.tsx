@@ -1,5 +1,6 @@
 import { HStack, Input } from "@chakra-ui/react";
 import { Field } from "@/components/ui/field";
+import { RefObject, SetStateAction } from "react";
 
 import {
   PopoverBody,
@@ -9,14 +10,11 @@ import {
   PopoverCloseTrigger,
 } from "@/components/ui/popover";
 import { FiSearch } from "react-icons/fi";
-
 import { CloseButton } from "@/components/ui/close-button";
-
-import BahanCheckBoxes from "../components/BahanCheckBoxes";
+import BahanCheckBoxes from "./BahanCheckBoxes";
 import TagList from "../molecules/TagList";
 import ReadonlyInputGroup from "../molecules/ReadOnlyInput";
-import { RefObject, SetStateAction } from "react";
-import { IBahan } from "../types/resepiTypes";
+import { IBahan } from "@/app/types/resepiTypes";
 
 type IPopoverBahanBahanProps = {
   bahanSearch: string;

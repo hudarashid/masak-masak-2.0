@@ -1,5 +1,5 @@
+import { IResepi } from "@/app/types/resepiTypes";
 import { Box, Center, VStack, Link as ChakraLink } from "@chakra-ui/react";
-import { IResepi } from "../types/resepiTypes";
 
 type IResepiHeader = {
   data: IResepi;
