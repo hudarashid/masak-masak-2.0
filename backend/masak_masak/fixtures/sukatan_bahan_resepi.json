@@ -1,494 +1,1497 @@
 [
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 1,
-        "fields": {
-            "resepi": 1,
-            "bahan": 2,
-            "jenis_sukatan": 2,
-            "sukatan": "4.00",
-            "created_at": "2024-10-28T21:07:58.024Z",
-            "updated_at": "2024-10-28T21:07:58.024Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 2,
-        "fields": {
-            "resepi": 1,
-            "bahan": 3,
-            "jenis_sukatan": 1,
-            "sukatan": "3.00",
-            "created_at": "2024-10-28T21:07:58.026Z",
-            "updated_at": "2024-10-28T21:07:58.026Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 3,
-        "fields": {
-            "resepi": 1,
-            "bahan": 1,
-            "jenis_sukatan": 3,
-            "sukatan": "2.00",
-            "created_at": "2024-10-28T21:07:58.027Z",
-            "updated_at": "2024-10-28T21:07:58.027Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 4,
-        "fields": {
-            "resepi": 1,
-            "bahan": 9,
-            "jenis_sukatan": 6,
-            "sukatan": "7.00",
-            "created_at": "2024-10-28T21:07:58.028Z",
-            "updated_at": "2024-10-28T21:07:58.028Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 5,
-        "fields": {
-            "resepi": 1,
-            "bahan": 18,
-            "jenis_sukatan": 7,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:07:58.028Z",
-            "updated_at": "2024-10-28T21:07:58.028Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 6,
-        "fields": {
-            "resepi": 1,
-            "bahan": 8,
-            "jenis_sukatan": 8,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:07:58.029Z",
-            "updated_at": "2024-10-28T21:07:58.029Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 7,
-        "fields": {
-            "resepi": 1,
-            "bahan": 10,
-            "jenis_sukatan": 9,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:07:58.030Z",
-            "updated_at": "2024-10-28T21:07:58.030Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 8,
-        "fields": {
-            "resepi": 1,
-            "bahan": 13,
-            "jenis_sukatan": 10,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:07:58.030Z",
-            "updated_at": "2024-10-28T21:07:58.030Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 9,
-        "fields": {
-            "resepi": 1,
-            "bahan": 11,
-            "jenis_sukatan": 3,
-            "sukatan": "2.00",
-            "created_at": "2024-10-28T21:07:58.031Z",
-            "updated_at": "2024-10-28T21:07:58.031Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 10,
-        "fields": {
-            "resepi": 1,
-            "bahan": 12,
-            "jenis_sukatan": 4,
-            "sukatan": "1.50",
-            "created_at": "2024-10-28T21:07:58.031Z",
-            "updated_at": "2024-10-28T21:07:58.031Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 11,
-        "fields": {
-            "resepi": 1,
-            "bahan": 14,
-            "jenis_sukatan": 4,
-            "sukatan": "1.50",
-            "created_at": "2024-10-28T21:07:58.032Z",
-            "updated_at": "2024-10-28T21:07:58.032Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 12,
-        "fields": {
-            "resepi": 1,
-            "bahan": 7,
-            "jenis_sukatan": 2,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:07:58.033Z",
-            "updated_at": "2024-10-28T21:07:58.033Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 13,
-        "fields": {
-            "resepi": 1,
-            "bahan": 16,
-            "jenis_sukatan": null,
-            "sukatan": null,
-            "created_at": "2024-10-28T21:07:58.034Z",
-            "updated_at": "2024-10-28T21:07:58.034Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 14,
-        "fields": {
-            "resepi": 1,
-            "bahan": 15,
-            "jenis_sukatan": null,
-            "sukatan": null,
-            "created_at": "2024-10-28T21:07:58.034Z",
-            "updated_at": "2024-10-28T21:07:58.034Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 15,
-        "fields": {
-            "resepi": 1,
-            "bahan": 19,
-            "jenis_sukatan": 2,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:07:58.035Z",
-            "updated_at": "2024-10-28T21:07:58.035Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 16,
-        "fields": {
-            "resepi": 2,
-            "bahan": 20,
-            "jenis_sukatan": 2,
-            "sukatan": "1.50",
-            "created_at": "2024-10-28T21:41:56.355Z",
-            "updated_at": "2024-10-28T21:41:56.355Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 17,
-        "fields": {
-            "resepi": 2,
-            "bahan": 21,
-            "jenis_sukatan": 2,
-            "sukatan": "3.00",
-            "created_at": "2024-10-28T21:41:56.357Z",
-            "updated_at": "2024-10-28T21:41:56.357Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 18,
-        "fields": {
-            "resepi": 2,
-            "bahan": 22,
-            "jenis_sukatan": 11,
-            "sukatan": "2.00",
-            "created_at": "2024-10-28T21:41:56.358Z",
-            "updated_at": "2024-10-28T21:41:56.358Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 19,
-        "fields": {
-            "resepi": 2,
-            "bahan": 13,
-            "jenis_sukatan": 10,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:41:56.359Z",
-            "updated_at": "2024-10-28T21:41:56.359Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 20,
-        "fields": {
-            "resepi": 2,
-            "bahan": 23,
-            "jenis_sukatan": 2,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:41:56.359Z",
-            "updated_at": "2024-10-28T21:41:56.359Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 21,
-        "fields": {
-            "resepi": 2,
-            "bahan": 11,
-            "jenis_sukatan": 3,
-            "sukatan": "4.00",
-            "created_at": "2024-10-28T21:41:56.360Z",
-            "updated_at": "2024-10-28T21:41:56.360Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 22,
-        "fields": {
-            "resepi": 2,
-            "bahan": 24,
-            "jenis_sukatan": null,
-            "sukatan": null,
-            "created_at": "2024-10-28T21:41:56.361Z",
-            "updated_at": "2024-10-28T21:41:56.361Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 23,
-        "fields": {
-            "resepi": 2,
-            "bahan": 25,
-            "jenis_sukatan": 4,
-            "sukatan": "4.00",
-            "created_at": "2024-10-28T21:41:56.362Z",
-            "updated_at": "2024-10-28T21:41:56.362Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 24,
-        "fields": {
-            "resepi": 2,
-            "bahan": 26,
-            "jenis_sukatan": 4,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:41:56.363Z",
-            "updated_at": "2024-10-28T21:41:56.363Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 25,
-        "fields": {
-            "resepi": 3,
-            "bahan": 27,
-            "jenis_sukatan": 2,
-            "sukatan": "0.25",
-            "created_at": "2024-10-28T21:51:57.725Z",
-            "updated_at": "2024-10-28T21:51:57.725Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 26,
-        "fields": {
-            "resepi": 3,
-            "bahan": 28,
-            "jenis_sukatan": 3,
-            "sukatan": "1.50",
-            "created_at": "2024-10-28T21:51:57.728Z",
-            "updated_at": "2024-10-28T21:51:57.728Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 27,
-        "fields": {
-            "resepi": 3,
-            "bahan": 29,
-            "jenis_sukatan": 6,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:51:57.728Z",
-            "updated_at": "2024-10-28T21:51:57.728Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 28,
-        "fields": {
-            "resepi": 3,
-            "bahan": 3,
-            "jenis_sukatan": 1,
-            "sukatan": "2.00",
-            "created_at": "2024-10-28T21:51:57.729Z",
-            "updated_at": "2024-10-28T21:51:57.729Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 29,
-        "fields": {
-            "resepi": 3,
-            "bahan": 9,
-            "jenis_sukatan": 6,
-            "sukatan": "3.50",
-            "created_at": "2024-10-28T21:51:57.730Z",
-            "updated_at": "2024-10-28T21:51:57.730Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 30,
-        "fields": {
-            "resepi": 3,
-            "bahan": 30,
-            "jenis_sukatan": 2,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:51:57.730Z",
-            "updated_at": "2024-10-28T21:51:57.730Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 31,
-        "fields": {
-            "resepi": 3,
-            "bahan": 25,
-            "jenis_sukatan": 2,
-            "sukatan": "2.50",
-            "created_at": "2024-10-28T21:51:57.731Z",
-            "updated_at": "2024-10-28T21:51:57.731Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 32,
-        "fields": {
-            "resepi": 3,
-            "bahan": 26,
-            "jenis_sukatan": 2,
-            "sukatan": "2.50",
-            "created_at": "2024-10-28T21:51:57.731Z",
-            "updated_at": "2024-10-28T21:51:57.731Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 33,
-        "fields": {
-            "resepi": 3,
-            "bahan": 31,
-            "jenis_sukatan": 10,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:51:57.732Z",
-            "updated_at": "2024-10-28T21:51:57.732Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 34,
-        "fields": {
-            "resepi": 3,
-            "bahan": 32,
-            "jenis_sukatan": 10,
-            "sukatan": "1.50",
-            "created_at": "2024-10-28T21:51:57.732Z",
-            "updated_at": "2024-10-28T21:51:57.732Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 35,
-        "fields": {
-            "resepi": 3,
-            "bahan": 13,
-            "jenis_sukatan": 10,
-            "sukatan": "2.00",
-            "created_at": "2024-10-28T21:51:57.733Z",
-            "updated_at": "2024-10-28T21:51:57.733Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 36,
-        "fields": {
-            "resepi": 3,
-            "bahan": 33,
-            "jenis_sukatan": 10,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:51:57.734Z",
-            "updated_at": "2024-10-28T21:51:57.734Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 37,
-        "fields": {
-            "resepi": 3,
-            "bahan": 18,
-            "jenis_sukatan": 7,
-            "sukatan": "2.00",
-            "created_at": "2024-10-28T21:51:57.734Z",
-            "updated_at": "2024-10-28T21:51:57.734Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 38,
-        "fields": {
-            "resepi": 3,
-            "bahan": 4,
-            "jenis_sukatan": 4,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:51:57.735Z",
-            "updated_at": "2024-10-28T21:51:57.735Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 39,
-        "fields": {
-            "resepi": 3,
-            "bahan": 11,
-            "jenis_sukatan": 3,
-            "sukatan": "1.00",
-            "created_at": "2024-10-28T21:51:57.736Z",
-            "updated_at": "2024-10-28T21:51:57.736Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 40,
-        "fields": {
-            "resepi": 3,
-            "bahan": 34,
-            "jenis_sukatan": 4,
-            "sukatan": "1.50",
-            "created_at": "2024-10-28T22:03:11.171Z",
-            "updated_at": "2024-10-28T22:03:11.171Z"
-        }
-    },
-    {
-        "model": "masak_masak.sukatanbahanresepi",
-        "pk": 41,
-        "fields": {
-            "resepi": 3,
-            "bahan": 35,
-            "jenis_sukatan": 12,
-            "sukatan": "2.00",
-            "created_at": "2024-10-28T22:03:11.171Z",
-            "updated_at": "2024-10-28T22:03:11.171Z"
-        }
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 1,
+    "fields": {
+      "resepi": 1,
+      "bahan": 2,
+      "jenis_sukatan": 2,
+      "sukatan": "4.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.024Z",
+      "updated_at": "2024-10-28T21:07:58.024Z"
     }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 2,
+    "fields": {
+      "resepi": 1,
+      "bahan": 3,
+      "jenis_sukatan": 1,
+      "sukatan": "3.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.026Z",
+      "updated_at": "2024-10-28T21:07:58.026Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 3,
+    "fields": {
+      "resepi": 1,
+      "bahan": 1,
+      "jenis_sukatan": 3,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.027Z",
+      "updated_at": "2024-10-28T21:07:58.027Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 4,
+    "fields": {
+      "resepi": 1,
+      "bahan": 9,
+      "jenis_sukatan": 6,
+      "sukatan": "7.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.028Z",
+      "updated_at": "2024-10-28T21:07:58.028Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 5,
+    "fields": {
+      "resepi": 1,
+      "bahan": 18,
+      "jenis_sukatan": 7,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.028Z",
+      "updated_at": "2024-10-28T21:07:58.028Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 6,
+    "fields": {
+      "resepi": 1,
+      "bahan": 8,
+      "jenis_sukatan": 8,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.029Z",
+      "updated_at": "2024-10-28T21:07:58.029Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 7,
+    "fields": {
+      "resepi": 1,
+      "bahan": 10,
+      "jenis_sukatan": 9,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.030Z",
+      "updated_at": "2024-10-28T21:07:58.030Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 8,
+    "fields": {
+      "resepi": 1,
+      "bahan": 13,
+      "jenis_sukatan": 10,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.030Z",
+      "updated_at": "2024-10-28T21:07:58.030Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 9,
+    "fields": {
+      "resepi": 1,
+      "bahan": 11,
+      "jenis_sukatan": 3,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.031Z",
+      "updated_at": "2024-10-28T21:07:58.031Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 10,
+    "fields": {
+      "resepi": 1,
+      "bahan": 12,
+      "jenis_sukatan": 4,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.031Z",
+      "updated_at": "2024-10-28T21:07:58.031Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 11,
+    "fields": {
+      "resepi": 1,
+      "bahan": 14,
+      "jenis_sukatan": 4,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.032Z",
+      "updated_at": "2024-10-28T21:07:58.032Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 12,
+    "fields": {
+      "resepi": 1,
+      "bahan": 7,
+      "jenis_sukatan": 2,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.033Z",
+      "updated_at": "2024-10-28T21:07:58.033Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 13,
+    "fields": {
+      "resepi": 1,
+      "bahan": 16,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.034Z",
+      "updated_at": "2024-10-28T21:07:58.034Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 14,
+    "fields": {
+      "resepi": 1,
+      "bahan": 15,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.034Z",
+      "updated_at": "2024-10-28T21:07:58.034Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 15,
+    "fields": {
+      "resepi": 1,
+      "bahan": 19,
+      "jenis_sukatan": 2,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:07:58.035Z",
+      "updated_at": "2024-10-28T21:07:58.035Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 16,
+    "fields": {
+      "resepi": 2,
+      "bahan": 20,
+      "jenis_sukatan": 2,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2024-10-28T21:41:56.355Z",
+      "updated_at": "2024-10-28T21:41:56.355Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 17,
+    "fields": {
+      "resepi": 2,
+      "bahan": 21,
+      "jenis_sukatan": 2,
+      "sukatan": "3.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:41:56.357Z",
+      "updated_at": "2024-10-28T21:41:56.357Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 18,
+    "fields": {
+      "resepi": 2,
+      "bahan": 22,
+      "jenis_sukatan": 11,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:41:56.358Z",
+      "updated_at": "2024-10-28T21:41:56.358Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 19,
+    "fields": {
+      "resepi": 2,
+      "bahan": 13,
+      "jenis_sukatan": 10,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:41:56.359Z",
+      "updated_at": "2024-10-28T21:41:56.359Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 20,
+    "fields": {
+      "resepi": 2,
+      "bahan": 23,
+      "jenis_sukatan": 2,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:41:56.359Z",
+      "updated_at": "2024-10-28T21:41:56.359Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 21,
+    "fields": {
+      "resepi": 2,
+      "bahan": 11,
+      "jenis_sukatan": 3,
+      "sukatan": "4.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:41:56.360Z",
+      "updated_at": "2024-10-28T21:41:56.360Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 22,
+    "fields": {
+      "resepi": 2,
+      "bahan": 24,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": false,
+      "created_at": "2024-10-28T21:41:56.361Z",
+      "updated_at": "2024-10-28T21:41:56.361Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 23,
+    "fields": {
+      "resepi": 2,
+      "bahan": 25,
+      "jenis_sukatan": 4,
+      "sukatan": "4.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:41:56.362Z",
+      "updated_at": "2024-10-28T21:41:56.362Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 24,
+    "fields": {
+      "resepi": 2,
+      "bahan": 26,
+      "jenis_sukatan": 4,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:41:56.363Z",
+      "updated_at": "2024-10-28T21:41:56.363Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 25,
+    "fields": {
+      "resepi": 3,
+      "bahan": 27,
+      "jenis_sukatan": 2,
+      "sukatan": "0.25",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.725Z",
+      "updated_at": "2024-10-28T21:51:57.725Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 26,
+    "fields": {
+      "resepi": 3,
+      "bahan": 28,
+      "jenis_sukatan": 3,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.728Z",
+      "updated_at": "2024-10-28T21:51:57.728Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 27,
+    "fields": {
+      "resepi": 3,
+      "bahan": 29,
+      "jenis_sukatan": 6,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.728Z",
+      "updated_at": "2024-10-28T21:51:57.728Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 28,
+    "fields": {
+      "resepi": 3,
+      "bahan": 3,
+      "jenis_sukatan": 1,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.729Z",
+      "updated_at": "2024-10-28T21:51:57.729Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 29,
+    "fields": {
+      "resepi": 3,
+      "bahan": 9,
+      "jenis_sukatan": 6,
+      "sukatan": "3.50",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.730Z",
+      "updated_at": "2024-10-28T21:51:57.730Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 30,
+    "fields": {
+      "resepi": 3,
+      "bahan": 30,
+      "jenis_sukatan": 2,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.730Z",
+      "updated_at": "2024-10-28T21:51:57.730Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 31,
+    "fields": {
+      "resepi": 3,
+      "bahan": 25,
+      "jenis_sukatan": 2,
+      "sukatan": "2.50",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.731Z",
+      "updated_at": "2024-10-28T21:51:57.731Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 32,
+    "fields": {
+      "resepi": 3,
+      "bahan": 26,
+      "jenis_sukatan": 2,
+      "sukatan": "2.50",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.731Z",
+      "updated_at": "2024-10-28T21:51:57.731Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 33,
+    "fields": {
+      "resepi": 3,
+      "bahan": 31,
+      "jenis_sukatan": 10,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.732Z",
+      "updated_at": "2024-10-28T21:51:57.732Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 34,
+    "fields": {
+      "resepi": 3,
+      "bahan": 32,
+      "jenis_sukatan": 10,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.732Z",
+      "updated_at": "2024-10-28T21:51:57.732Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 35,
+    "fields": {
+      "resepi": 3,
+      "bahan": 13,
+      "jenis_sukatan": 10,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.733Z",
+      "updated_at": "2024-10-28T21:51:57.733Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 36,
+    "fields": {
+      "resepi": 3,
+      "bahan": 33,
+      "jenis_sukatan": 10,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.734Z",
+      "updated_at": "2024-10-28T21:51:57.734Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 37,
+    "fields": {
+      "resepi": 3,
+      "bahan": 18,
+      "jenis_sukatan": 7,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.734Z",
+      "updated_at": "2024-10-28T21:51:57.734Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 38,
+    "fields": {
+      "resepi": 3,
+      "bahan": 4,
+      "jenis_sukatan": 4,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.735Z",
+      "updated_at": "2024-10-28T21:51:57.735Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 39,
+    "fields": {
+      "resepi": 3,
+      "bahan": 11,
+      "jenis_sukatan": 3,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-10-28T21:51:57.736Z",
+      "updated_at": "2024-10-28T21:51:57.736Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 40,
+    "fields": {
+      "resepi": 3,
+      "bahan": 34,
+      "jenis_sukatan": 4,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2024-10-28T22:03:11.171Z",
+      "updated_at": "2024-10-28T22:03:11.171Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 41,
+    "fields": {
+      "resepi": 3,
+      "bahan": 35,
+      "jenis_sukatan": 12,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2024-10-28T22:03:11.171Z",
+      "updated_at": "2024-10-28T22:03:11.171Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 42,
+    "fields": {
+      "resepi": 4,
+      "bahan": 3,
+      "jenis_sukatan": 1,
+      "sukatan": "3.00",
+      "optional": false,
+      "created_at": "2024-12-25T17:20:45.398Z",
+      "updated_at": "2025-01-05T18:40:55.414Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 43,
+    "fields": {
+      "resepi": 4,
+      "bahan": 36,
+      "jenis_sukatan": 9,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-12-25T17:20:45.405Z",
+      "updated_at": "2025-01-05T18:40:55.417Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 44,
+    "fields": {
+      "resepi": 4,
+      "bahan": 72,
+      "jenis_sukatan": 4,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2024-12-25T17:20:45.406Z",
+      "updated_at": "2025-01-05T18:40:55.419Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 45,
+    "fields": {
+      "resepi": 5,
+      "bahan": 26,
+      "jenis_sukatan": 4,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2024-12-25T17:28:40.104Z",
+      "updated_at": "2025-01-05T17:25:52.499Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 46,
+    "fields": {
+      "resepi": 5,
+      "bahan": 50,
+      "jenis_sukatan": 2,
+      "sukatan": "3.25",
+      "optional": false,
+      "created_at": "2024-12-25T17:28:40.105Z",
+      "updated_at": "2025-01-05T17:25:52.502Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 48,
+    "fields": {
+      "resepi": 5,
+      "bahan": 11,
+      "jenis_sukatan": 3,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2024-12-25T17:28:40.106Z",
+      "updated_at": "2025-01-05T17:25:52.503Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 49,
+    "fields": {
+      "resepi": 5,
+      "bahan": 49,
+      "jenis_sukatan": 14,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2025-01-05T17:25:52.505Z",
+      "updated_at": "2025-01-05T17:25:52.505Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 50,
+    "fields": {
+      "resepi": 5,
+      "bahan": 51,
+      "jenis_sukatan": 4,
+      "sukatan": "3.00",
+      "optional": false,
+      "created_at": "2025-01-05T17:25:52.507Z",
+      "updated_at": "2025-01-05T17:25:52.507Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 51,
+    "fields": {
+      "resepi": 5,
+      "bahan": 3,
+      "jenis_sukatan": 1,
+      "sukatan": "4.00",
+      "optional": false,
+      "created_at": "2025-01-05T17:25:52.508Z",
+      "updated_at": "2025-01-05T17:25:52.508Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 52,
+    "fields": {
+      "resepi": 5,
+      "bahan": 52,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": false,
+      "created_at": "2025-01-05T17:25:52.509Z",
+      "updated_at": "2025-01-05T17:25:52.509Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 53,
+    "fields": {
+      "resepi": 5,
+      "bahan": 53,
+      "jenis_sukatan": 4,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2025-01-05T17:25:52.510Z",
+      "updated_at": "2025-01-05T17:25:52.510Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 54,
+    "fields": {
+      "resepi": 5,
+      "bahan": 54,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": false,
+      "created_at": "2025-01-05T17:25:52.512Z",
+      "updated_at": "2025-01-05T17:25:52.512Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 55,
+    "fields": {
+      "resepi": 5,
+      "bahan": 55,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": true,
+      "created_at": "2025-01-05T17:25:52.513Z",
+      "updated_at": "2025-01-05T17:27:46.201Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 56,
+    "fields": {
+      "resepi": 5,
+      "bahan": 56,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": true,
+      "created_at": "2025-01-05T17:25:52.514Z",
+      "updated_at": "2025-01-05T17:27:46.204Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 57,
+    "fields": {
+      "resepi": 5,
+      "bahan": 32,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": true,
+      "created_at": "2025-01-05T17:25:52.515Z",
+      "updated_at": "2025-01-05T17:25:52.515Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 58,
+    "fields": {
+      "resepi": 5,
+      "bahan": 31,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": true,
+      "created_at": "2025-01-05T17:25:52.516Z",
+      "updated_at": "2025-01-05T17:25:52.516Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 59,
+    "fields": {
+      "resepi": 5,
+      "bahan": 57,
+      "jenis_sukatan": 15,
+      "sukatan": "0.50",
+      "optional": false,
+      "created_at": "2025-01-05T17:25:52.517Z",
+      "updated_at": "2025-01-05T17:25:52.517Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 60,
+    "fields": {
+      "resepi": 5,
+      "bahan": 58,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": false,
+      "created_at": "2025-01-05T17:25:52.518Z",
+      "updated_at": "2025-01-05T17:25:52.518Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 61,
+    "fields": {
+      "resepi": 5,
+      "bahan": 9,
+      "jenis_sukatan": 6,
+      "sukatan": "3.00",
+      "optional": false,
+      "created_at": "2025-01-05T17:25:52.519Z",
+      "updated_at": "2025-01-05T17:25:52.519Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 62,
+    "fields": {
+      "resepi": 5,
+      "bahan": 15,
+      "jenis_sukatan": 3,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T17:25:52.520Z",
+      "updated_at": "2025-01-05T17:25:52.520Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 63,
+    "fields": {
+      "resepi": 4,
+      "bahan": 59,
+      "jenis_sukatan": 16,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:07:48.559Z",
+      "updated_at": "2025-01-05T18:07:48.559Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 64,
+    "fields": {
+      "resepi": 4,
+      "bahan": 60,
+      "jenis_sukatan": 17,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.607Z",
+      "updated_at": "2025-01-05T18:27:18.607Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 65,
+    "fields": {
+      "resepi": 4,
+      "bahan": 61,
+      "jenis_sukatan": 3,
+      "sukatan": "4.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.610Z",
+      "updated_at": "2025-01-05T18:27:18.610Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 66,
+    "fields": {
+      "resepi": 4,
+      "bahan": 62,
+      "jenis_sukatan": 17,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.611Z",
+      "updated_at": "2025-01-05T18:27:18.611Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 67,
+    "fields": {
+      "resepi": 4,
+      "bahan": 63,
+      "jenis_sukatan": 18,
+      "sukatan": "500.03",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.612Z",
+      "updated_at": "2025-01-05T18:40:55.421Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 68,
+    "fields": {
+      "resepi": 4,
+      "bahan": 64,
+      "jenis_sukatan": 10,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.613Z",
+      "updated_at": "2025-01-05T18:27:18.613Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 69,
+    "fields": {
+      "resepi": 4,
+      "bahan": 65,
+      "jenis_sukatan": 4,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.614Z",
+      "updated_at": "2025-01-05T18:27:18.614Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 70,
+    "fields": {
+      "resepi": 4,
+      "bahan": 66,
+      "jenis_sukatan": 10,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.615Z",
+      "updated_at": "2025-01-05T18:27:18.615Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 71,
+    "fields": {
+      "resepi": 4,
+      "bahan": 67,
+      "jenis_sukatan": 4,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.616Z",
+      "updated_at": "2025-01-05T18:27:18.616Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 72,
+    "fields": {
+      "resepi": 4,
+      "bahan": 68,
+      "jenis_sukatan": 16,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.616Z",
+      "updated_at": "2025-01-05T18:27:18.616Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 73,
+    "fields": {
+      "resepi": 4,
+      "bahan": 22,
+      "jenis_sukatan": 11,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.617Z",
+      "updated_at": "2025-01-05T18:27:18.617Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 74,
+    "fields": {
+      "resepi": 4,
+      "bahan": 38,
+      "jenis_sukatan": 3,
+      "sukatan": "4.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.618Z",
+      "updated_at": "2025-01-05T18:40:55.423Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 75,
+    "fields": {
+      "resepi": 4,
+      "bahan": 29,
+      "jenis_sukatan": 6,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.619Z",
+      "updated_at": "2025-01-05T18:27:18.619Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 76,
+    "fields": {
+      "resepi": 4,
+      "bahan": 4,
+      "jenis_sukatan": 4,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.620Z",
+      "updated_at": "2025-01-05T18:27:18.620Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 77,
+    "fields": {
+      "resepi": 4,
+      "bahan": 69,
+      "jenis_sukatan": 3,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.621Z",
+      "updated_at": "2025-01-05T18:27:18.621Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 78,
+    "fields": {
+      "resepi": 4,
+      "bahan": 12,
+      "jenis_sukatan": 2,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.621Z",
+      "updated_at": "2025-01-05T18:40:55.424Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 79,
+    "fields": {
+      "resepi": 4,
+      "bahan": 70,
+      "jenis_sukatan": 4,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.622Z",
+      "updated_at": "2025-01-05T18:27:18.622Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 80,
+    "fields": {
+      "resepi": 4,
+      "bahan": 71,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": true,
+      "created_at": "2025-01-05T18:27:18.623Z",
+      "updated_at": "2025-01-05T18:27:18.623Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 81,
+    "fields": {
+      "resepi": 4,
+      "bahan": 53,
+      "jenis_sukatan": 4,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T18:27:18.624Z",
+      "updated_at": "2025-01-05T18:27:18.624Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 82,
+    "fields": {
+      "resepi": 6,
+      "bahan": 17,
+      "jenis_sukatan": 3,
+      "sukatan": "0.50",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.213Z",
+      "updated_at": "2025-01-05T19:32:23.213Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 83,
+    "fields": {
+      "resepi": 6,
+      "bahan": 3,
+      "jenis_sukatan": 1,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.216Z",
+      "updated_at": "2025-01-05T19:32:23.216Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 84,
+    "fields": {
+      "resepi": 6,
+      "bahan": 10,
+      "jenis_sukatan": 9,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.217Z",
+      "updated_at": "2025-01-05T19:32:23.217Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 85,
+    "fields": {
+      "resepi": 6,
+      "bahan": 7,
+      "jenis_sukatan": 2,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.218Z",
+      "updated_at": "2025-01-05T19:32:23.218Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 86,
+    "fields": {
+      "resepi": 6,
+      "bahan": 11,
+      "jenis_sukatan": 3,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.219Z",
+      "updated_at": "2025-01-05T19:32:23.219Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 87,
+    "fields": {
+      "resepi": 6,
+      "bahan": 18,
+      "jenis_sukatan": 18,
+      "sukatan": "300.00",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.220Z",
+      "updated_at": "2025-01-05T19:32:23.220Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 88,
+    "fields": {
+      "resepi": 6,
+      "bahan": 73,
+      "jenis_sukatan": 2,
+      "sukatan": "0.25",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.222Z",
+      "updated_at": "2025-01-05T19:32:23.222Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 89,
+    "fields": {
+      "resepi": 6,
+      "bahan": 2,
+      "jenis_sukatan": 2,
+      "sukatan": "2.50",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.224Z",
+      "updated_at": "2025-01-05T19:32:23.224Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 90,
+    "fields": {
+      "resepi": 6,
+      "bahan": 53,
+      "jenis_sukatan": 4,
+      "sukatan": "0.50",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.225Z",
+      "updated_at": "2025-01-05T19:32:23.226Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 91,
+    "fields": {
+      "resepi": 6,
+      "bahan": 74,
+      "jenis_sukatan": 4,
+      "sukatan": "0.50",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.227Z",
+      "updated_at": "2025-01-05T19:32:23.227Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 92,
+    "fields": {
+      "resepi": 6,
+      "bahan": 12,
+      "jenis_sukatan": 4,
+      "sukatan": "0.50",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.228Z",
+      "updated_at": "2025-01-05T19:32:23.228Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 93,
+    "fields": {
+      "resepi": 6,
+      "bahan": 9,
+      "jenis_sukatan": 3,
+      "sukatan": "4.50",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.229Z",
+      "updated_at": "2025-01-05T19:32:23.229Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 94,
+    "fields": {
+      "resepi": 6,
+      "bahan": 8,
+      "jenis_sukatan": 8,
+      "sukatan": "0.50",
+      "optional": false,
+      "created_at": "2025-01-05T19:32:23.230Z",
+      "updated_at": "2025-01-05T19:32:23.230Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 95,
+    "fields": {
+      "resepi": 7,
+      "bahan": 75,
+      "jenis_sukatan": 14,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2025-01-05T19:43:57.803Z",
+      "updated_at": "2025-01-05T19:43:57.803Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 96,
+    "fields": {
+      "resepi": 7,
+      "bahan": 1,
+      "jenis_sukatan": 3,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T19:43:57.806Z",
+      "updated_at": "2025-01-05T19:43:57.806Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 97,
+    "fields": {
+      "resepi": 7,
+      "bahan": 3,
+      "jenis_sukatan": 1,
+      "sukatan": "2.00",
+      "optional": false,
+      "created_at": "2025-01-05T19:43:57.807Z",
+      "updated_at": "2025-01-05T19:43:57.807Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 98,
+    "fields": {
+      "resepi": 7,
+      "bahan": 18,
+      "jenis_sukatan": 18,
+      "sukatan": "200.00",
+      "optional": true,
+      "created_at": "2025-01-05T19:43:57.808Z",
+      "updated_at": "2025-01-05T19:43:57.808Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 99,
+    "fields": {
+      "resepi": 7,
+      "bahan": 76,
+      "jenis_sukatan": 18,
+      "sukatan": "200.00",
+      "optional": true,
+      "created_at": "2025-01-05T19:43:57.809Z",
+      "updated_at": "2025-01-05T19:43:57.809Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 100,
+    "fields": {
+      "resepi": 7,
+      "bahan": 77,
+      "jenis_sukatan": 18,
+      "sukatan": "200.00",
+      "optional": true,
+      "created_at": "2025-01-05T19:43:57.810Z",
+      "updated_at": "2025-01-05T19:43:57.810Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 101,
+    "fields": {
+      "resepi": 7,
+      "bahan": 72,
+      "jenis_sukatan": 4,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T19:43:57.810Z",
+      "updated_at": "2025-01-05T19:43:57.810Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 102,
+    "fields": {
+      "resepi": 7,
+      "bahan": 78,
+      "jenis_sukatan": 4,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T19:43:57.811Z",
+      "updated_at": "2025-01-05T19:43:57.811Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 103,
+    "fields": {
+      "resepi": 7,
+      "bahan": 12,
+      "jenis_sukatan": 4,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-05T19:43:57.812Z",
+      "updated_at": "2025-01-05T19:43:57.812Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 104,
+    "fields": {
+      "resepi": 7,
+      "bahan": 9,
+      "jenis_sukatan": 3,
+      "sukatan": "2.50",
+      "optional": false,
+      "created_at": "2025-01-05T19:43:57.813Z",
+      "updated_at": "2025-01-05T19:43:57.813Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 105,
+    "fields": {
+      "resepi": 7,
+      "bahan": 79,
+      "jenis_sukatan": 11,
+      "sukatan": "5.50",
+      "optional": true,
+      "created_at": "2025-01-05T19:43:57.813Z",
+      "updated_at": "2025-01-05T19:43:57.813Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 106,
+    "fields": {
+      "resepi": 8,
+      "bahan": 5,
+      "jenis_sukatan": 18,
+      "sukatan": "400.00",
+      "optional": false,
+      "created_at": "2025-01-18T12:48:06.467Z",
+      "updated_at": "2025-01-18T12:48:06.467Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 107,
+    "fields": {
+      "resepi": 8,
+      "bahan": 26,
+      "jenis_sukatan": 10,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2025-01-18T12:48:06.488Z",
+      "updated_at": "2025-01-18T12:48:06.488Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 108,
+    "fields": {
+      "resepi": 8,
+      "bahan": 80,
+      "jenis_sukatan": 4,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-18T12:48:06.508Z",
+      "updated_at": "2025-01-18T12:48:06.508Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 109,
+    "fields": {
+      "resepi": 8,
+      "bahan": 12,
+      "jenis_sukatan": 4,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2025-01-18T12:48:06.528Z",
+      "updated_at": "2025-01-18T12:48:06.528Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 110,
+    "fields": {
+      "resepi": 8,
+      "bahan": 51,
+      "jenis_sukatan": 2,
+      "sukatan": "0.50",
+      "optional": false,
+      "created_at": "2025-01-18T12:48:06.551Z",
+      "updated_at": "2025-01-18T12:48:06.551Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 111,
+    "fields": {
+      "resepi": 8,
+      "bahan": 3,
+      "jenis_sukatan": 1,
+      "sukatan": "3.00",
+      "optional": false,
+      "created_at": "2025-01-18T12:48:06.583Z",
+      "updated_at": "2025-01-18T12:48:06.583Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 112,
+    "fields": {
+      "resepi": 8,
+      "bahan": 28,
+      "jenis_sukatan": 3,
+      "sukatan": "0.50",
+      "optional": false,
+      "created_at": "2025-01-18T12:48:06.603Z",
+      "updated_at": "2025-01-18T12:48:06.603Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 113,
+    "fields": {
+      "resepi": 8,
+      "bahan": 9,
+      "jenis_sukatan": 3,
+      "sukatan": "7.50",
+      "optional": false,
+      "created_at": "2025-01-18T12:48:06.623Z",
+      "updated_at": "2025-01-18T12:48:06.623Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 114,
+    "fields": {
+      "resepi": 8,
+      "bahan": 52,
+      "jenis_sukatan": 19,
+      "sukatan": "1.00",
+      "optional": false,
+      "created_at": "2025-01-18T12:48:06.646Z",
+      "updated_at": "2025-01-18T12:48:06.646Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 115,
+    "fields": {
+      "resepi": 8,
+      "bahan": 53,
+      "jenis_sukatan": 4,
+      "sukatan": "1.50",
+      "optional": false,
+      "created_at": "2025-01-18T12:48:06.667Z",
+      "updated_at": "2025-01-18T12:48:06.667Z"
+    }
+  },
+  {
+    "model": "masak_masak.sukatanbahanresepi",
+    "pk": 116,
+    "fields": {
+      "resepi": 8,
+      "bahan": 81,
+      "jenis_sukatan": null,
+      "sukatan": null,
+      "optional": false,
+      "created_at": "2025-01-18T12:48:06.686Z",
+      "updated_at": "2025-01-18T12:48:06.686Z"
+    }
+  }
 ]

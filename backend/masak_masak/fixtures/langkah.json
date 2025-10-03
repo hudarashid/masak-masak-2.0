@@ -1,82 +1,301 @@
 [
   {
-    "model": "masak_masak.masakan",
-    "pk": 1,
-    "fields": {
-      "name": "Nasi goreng",
-      "description": "nasi goreng ala kampung",
-      "created_at": "2024-10-10T20:05:43.119Z",
-      "updated_at": "2024-10-12T19:32:09.505Z"
-    }
-  },
-  {
-    "model": "masak_masak.masakan",
+    "model": "masak_masak.langkah",
     "pk": 2,
     "fields": {
-      "name": "Kari ayam",
-      "description": "Hidangan kari ayam dengan kentang sesuai dimakan dengan nasi panas-panas",
-      "created_at": "2024-10-13T20:19:21.140Z",
-      "updated_at": "2024-10-13T20:19:21.140Z"
+      "resepi": 1,
+      "title": null,
+      "description": [
+        "Buang akar sayur kangkung dan basuh bersih, asing bahagian daun dan batang",
+        "Pecah 2 biji telur",
+        "Bakar belacan",
+        "Potong ayam menjadi ketulan kecil",
+        "Prep bahan tumbuk, potong kasar bawang putih, bawang merah kecil, buang tangkai cili padi dan potong kasar",
+        "Masukkan sikit ikan bilis dalam lesung batu dan tumbuk separuh hancur",
+        "Masukkan potongan bawang putih dalam lesung batu dan tumbuk",
+        "Masukkan bawang merah kecil dan tumbuk",
+        "Masukkan cili padi dan tumbung halus",
+        "Panaskan minyak (3-4 sudu besar)",
+        "Goreng telur hancur kasar dan tidak terlalu garing, angkat dan ketepikan",
+        "Tambah minyak, goreng ikan bilis, api sederhana, kerap kacau, goreng hingga garing",
+        "Tumis bahan tumbuk, kacau sehingga garing",
+        "Masukkan belacan bakar dalam gorengan",
+        "Masukkan ketulan isi ayam, goreng separuh masak",
+        "Masukkan batang kangkung",
+        "Masukkan sambal belacan",
+        "Masukkan 3 cawan nasi sejuk, kacau sebati",
+        "Masukkan 1 cawan lagi",
+        "Masukkan garam, telur goreng hancur, dan kangkung",
+        "Tambah kicap untuk tambah rasa",
+        "Masukkan ikan bilis goreng",
+        "Prep bahan hiasan, potong timung dan cili dan hias"
+      ],
+      "created_at": "2024-10-14T19:54:55.292Z",
+      "updated_at": "2024-10-15T19:37:52.370Z"
     }
   },
   {
-    "model": "masak_masak.masakan",
+    "model": "masak_masak.langkah",
     "pk": 3,
     "fields": {
-      "name": "Kuih Seri Muka",
-      "description": "",
-      "created_at": "2024-10-28T21:18:32.842Z",
-      "updated_at": "2024-10-28T21:18:32.842Z"
+      "resepi": 2,
+      "title": "Bahagian bawah - Pulut",
+      "description": [
+        "Rendam beras pulut dalam air semalaman atau 4-5 jam",
+        "Buang air beras pulut selepas direndam dan campurkan dengan santan + 1 sudu besar garam (sampai cukup untuk menutup beras pulut) di dalam loyang 8 inci diameter",
+        "Kukus beras pulut yang dicampur santan selama 20 minit atau sehingga pulut dimasak"
+      ],
+      "created_at": "2024-10-28T21:41:56.364Z",
+      "updated_at": "2025-01-05T11:39:30.605Z"
     }
   },
   {
-    "model": "masak_masak.masakan",
+    "model": "masak_masak.langkah",
     "pk": 4,
     "fields": {
-      "name": "Butter Chicken",
-      "description": "Butter Chicken/Ayam Masak butter ala Jibril.",
-      "created_at": "2024-10-28T21:45:28.797Z",
-      "updated_at": "2024-10-28T21:45:28.797Z"
+      "resepi": 3,
+      "title": "Cara-cara untuk ayam goreng",
+      "description": [
+        "Potong isi ayam kepada ketulan kecil.",
+        "Gaul isi ayam dengan tepung gandum, serbuk lada putih, serbuk lada hitam, garam, serbuk kari, telur, tepung jagung dan sedikit air (adunan perlu pekat).",
+        "Gaul sampai isi ayam bersalut sebati.",
+        "Perap selama setengah jam (pilihan).",
+        "Panaskan minyak dan goreng ayam.",
+        "Kerap balik-balikkan ayam.",
+        "Angkat dan toskan minyak.",
+        "Goreng daun kari (untuk hiasan) sampai garing. Angkat dan toskan minyak."
+      ],
+      "created_at": "2024-10-28T22:03:11.172Z",
+      "updated_at": "2025-01-05T11:48:41.225Z"
     }
   },
   {
-    "model": "masak_masak.masakan",
+    "model": "masak_masak.langkah",
     "pk": 5,
     "fields": {
-      "name": "Daging Masak Hitam Berempah",
-      "description": "Daging Masak Hitam berempah yang pekat kuahnya, harum sangat masakan ni dan rasa ala-ala macam daging masak hitam kat restoran mamak. Sedap kalau dimakan bersama nasi tomato, nasi minyak, atau makan dgn nasi putih je pun sedap.",
-      "created_at": "2024-12-25T17:17:14.450Z",
-      "updated_at": "2024-12-25T17:17:14.450Z"
+      "resepi": 4,
+      "title": "Perapan daging",
+      "description": [
+        "Hiris daging melintang arah urat supaya tidak liat.",
+        "Perap daging dengan bahan-bahan tumbuk halus dan bahan-bahan untuk perapan selama minimum 1/2 jam. (- 1 sudu besar sos tiram  - 1 sudu besar kicap manis  - 1 sudu kecil serbuk jintan putih  - 1 sudu besar serbuk ketumbar - 1 sudu kecil serbuk jintan manis)"
+      ],
+      "created_at": "2024-12-25T17:20:45.407Z",
+      "updated_at": "2025-01-05T18:41:15.600Z"
     }
   },
   {
-    "model": "masak_masak.masakan",
+    "model": "masak_masak.langkah",
     "pk": 6,
     "fields": {
-      "name": "Telur",
-      "description": "",
-      "created_at": "2024-12-25T17:26:06.329Z",
-      "updated_at": "2024-12-25T17:26:06.329Z"
+      "resepi": 5,
+      "title": null,
+      "description": [
+        "Potong tauhu telur tebal anggaran 1 ½cm dan ketepikan",
+        "Potong brokoli. Kalau nak tukar sayur lain pon boleh macam sayur sawi ke, ikutlah sayur yang anda suka.",
+        "Lobak merah kupas kulit dan potong mancis.",
+        "Bawang putih cincang kasar.",
+        "Cili padi dan cili merah hiris nipis.",
+        "Cendawan bilas bersih dan lap kering. Pilihan sendiri untuk guna cendawan shitake atau cendawan shimeji ",
+        "Cendawan shitake hiris tebal-tebal (barulah sedap makan kenyal-kenyal).",
+        "Daun bawang asingkan batang (untuk tumisan) dan daun (untuk taburan) kemudian potong kasar kedua-dua bahagian.",
+        "Bancuh tepung jagung anggaran 1-2 sb tepung dan 1/4 cawan air masak.",
+        "Pecahkan telur kemudian tambah sedikit air (supaya telur cair jadi senang nak tuang masuk dalam kuah nanti). Pukul sebati dan ketepikan.",
+        "Salut tauhu telur dengan tepung jagung.",
+        "Panaskan minyak dan goreng tauhu telur sampai perang kekuningan.",
+        "Angkat tauhu dan ketepikan.",
+        "Dalam kuali yang berasinggan masukkan minyak masak.",
+        "Masukkan bawang putih dan tumis sampai bawang kekuningan.",
+        "Masukkan daun bawang (bahagian batang / putih) dan kacau sampai layu.",
+        "Masukkan sos tiram dan carrot. Kacau dalam 10-15 saat dan terus masukkan air.",
+        "Masukkan cendawan shitake (kalau guna cendawan lain boleh masuk lambat sikit sebab yang lain cepat masak) dan serbuk lada putih.",
+        "Masak sampai kuah mendidih.",
+        "Masukkan air tepung jagung (tuang sikit-sikit, agak-agak sampai dapat kepekatan kuah yang kita nak).",
+        "Masukkan kiub pati ayam dan garam. Kacau sebati.",
+        "Tuang masuk telur dengan cara tarik tinggi-tinggi dan tuang sikit-sikit sambil sebelah tangan kacau perlahan-lahan (Teknik egg drop).",
+        "Campak masuk brokoli, cili dan daun bawang.",
+        "Akhir sekali masukkan tauhu telur yang kita goreng tadi.",
+        "Tuang dalam mangkuk dan sedia untuk dihidang."
+      ],
+      "created_at": "2024-12-25T17:28:40.106Z",
+      "updated_at": "2025-01-05T17:25:52.521Z"
     }
   },
   {
-    "model": "masak_masak.masakan",
+    "model": "masak_masak.langkah",
     "pk": 7,
     "fields": {
-      "name": "Maggi goreng",
-      "description": "",
-      "created_at": "2025-01-05T19:34:01.193Z",
-      "updated_at": "2025-01-05T19:34:01.193Z"
+      "resepi": 2,
+      "title": "Bahagian Atas - Telur",
+      "description": [
+        "Campur telur (4 biji), santan (1.5 cawan), gula (1 cawan), tepung, pewarna hijau.",
+        "Kemudian tapis campuran"
+      ],
+      "created_at": "2024-12-29T21:14:13.927Z",
+      "updated_at": "2025-01-05T11:50:12.739Z"
     }
   },
   {
-    "model": "masak_masak.masakan",
+    "model": "masak_masak.langkah",
     "pk": 8,
     "fields": {
-      "name": "Ayam",
-      "description": "",
-      "created_at": "2025-01-18T12:42:27.913Z",
-      "updated_at": "2025-01-18T12:42:43.245Z"
+      "resepi": 2,
+      "title": "Langkah terakhir",
+      "description": [
+        "Apabila beras pulut dimasak, keluarkan dari kukusan dan ratakan pulut dengan sudu/tangan. Pastikan bahagian pulut mampat.",
+        "Perlahan-lahan tuang campuran di atas bahagian atas campuran pulut. Kukus lagi selama 30 minit atau sehingga masak.",
+        "Secara alternatif, bahagikan campuran atas kepada 3 bahagian and kukus sehingga masak. Ulang 2 kali."
+      ],
+      "created_at": "2024-12-29T21:14:13.930Z",
+      "updated_at": "2025-01-05T11:39:30.606Z"
+    }
+  },
+  {
+    "model": "masak_masak.langkah",
+    "pk": 9,
+    "fields": {
+      "resepi": 3,
+      "title": "Cara-cara untuk kuah butter",
+      "description": [
+        "Potong dadu bawang holland.",
+        "Cincang halus bawang putih.",
+        "Hiris halus cili padi.",
+        "Dalam kuali yang sama, tinggalkan anggaran 1 sb minyak masak dan tambah mentega.",
+        "Masukkan bawang holland dan daun kari. Kacau sampai bawang layu.",
+        "Masukkan bawang putih dan cili padi. Kacau sampai bawang putih garing.",
+        "Masukkan cili padi, susu cair, garam dan kepinggan keju (pilihan) dan masak sampai keju cair.",
+        "Masukkan ayam dan kacau sampai ayam bersalut sebati.",
+        "Reneh kuah sampai mendidih untuk pekatkan sikit kuah.",
+        "Hidang bersama taburan daun kari dan hirisan cili padi."
+      ],
+      "created_at": "2025-01-05T11:48:41.228Z",
+      "updated_at": "2025-01-05T11:48:41.228Z"
+    }
+  },
+  {
+    "model": "masak_masak.langkah",
+    "pk": 10,
+    "fields": {
+      "resepi": 3,
+      "title": "Tip",
+      "description": [
+        "Masa tumis bawang masuk bawang putih lambat sikit sebab bawang putih cepat hangit.",
+        "Seeloknya ayam goreng dimasukkan masa nak hidang atau dekat-dekat nak makan."
+      ],
+      "created_at": "2025-01-05T11:48:41.233Z",
+      "updated_at": "2025-01-05T11:48:41.233Z"
+    }
+  },
+  {
+    "model": "masak_masak.langkah",
+    "pk": 11,
+    "fields": {
+      "resepi": 5,
+      "title": "Tip",
+      "description": [
+        "Tauhu telur sangan lembut, hati-hati masa nak keluarkan tauhu telur dari plastic jangan ganas takut hancur.",
+        "Pastikan salut tauhu telur dengan tepung jagung masa dekat-dekat nak goreng."
+      ],
+      "created_at": "2025-01-05T17:25:52.525Z",
+      "updated_at": "2025-01-05T17:25:52.525Z"
+    }
+  },
+  {
+    "model": "masak_masak.langkah",
+    "pk": 12,
+    "fields": {
+      "resepi": 4,
+      "title": "Masakan daging",
+      "description": [
+        "Panaskan minyak sapi di dalam kuali dan masukkan serai, daun pandan, kayu manis,buah pelaga, bunga lawang dan bunga cengkih.",
+        "Masukkan 3 hirisan nipis bawang besar. Kacau sampai lembut, tidak perlu sampai garing. Masukkan bawang putih dan halia yang dicincang.",
+        "Lurutkan daun kari. Kacau seketika.",
+        "Masukkan pula cili kisar dan tumis sehingga garing.",
+        "Masukkan tomato dan masak sehingga tomato lembut.",
+        "Masukkan daging yang diperap tadi dan tambah lagi kicap manis secukupnya.",
+        "Masak sehingga daging empuk dan kuah menjadi pekat.",
+        "Masukkan 1 biji bawang besar yang dikisar kasar. Langkah ini perlu untuk pekatkan kuah.",
+        "Masukkan bawang goreng, garam secukup rasa.",
+        "Hiaskan dengan daun ketumbar dan bawang goreng."
+      ],
+      "created_at": "2025-01-05T18:40:55.429Z",
+      "updated_at": "2025-01-05T18:53:46.064Z"
+    }
+  },
+  {
+    "model": "masak_masak.langkah",
+    "pk": 13,
+    "fields": {
+      "resepi": 4,
+      "title": "Tip",
+      "description": [
+        "Lagi lama diperap daging, makin sedap rasanya kerana bahan perapan meresap ke dalam daging dan menjadikannya lembut."
+      ],
+      "created_at": "2025-01-05T18:40:55.433Z",
+      "updated_at": "2025-01-05T18:40:55.433Z"
+    }
+  },
+  {
+    "model": "masak_masak.langkah",
+    "pk": 14,
+    "fields": {
+      "resepi": 6,
+      "title": null,
+      "description": [
+        "Tumbuk bawang putih, bawang merah, segenggam ikan bilis, belacan sampai lumat sampai jadi pes.",
+        "Goreng telur mata.",
+        "Goreng ikan bilis.",
+        "Tumis bahan tumbuk.",
+        "Masukkan lauk - isi ayam, fish cake.",
+        "Masukkan nasi",
+        "Masukkan sedikit sos tiram, kicap manis dan sos ikan. Gaul sebati",
+        "Masukkan cili padi yang ditumbuk.",
+        "Masukkan kangkung dan ikan bilis goreng.",
+        "Tambah seasoning secukup rasa."
+      ],
+      "created_at": "2025-01-05T19:32:23.231Z",
+      "updated_at": "2025-01-05T19:33:04.333Z"
+    }
+  },
+  {
+    "model": "masak_masak.langkah",
+    "pk": 15,
+    "fields": {
+      "resepi": 7,
+      "title": null,
+      "description": [
+        "Rebus maggi. ",
+        "Tumis bawang merah dan bawang putih.",
+        "Masukkan isi ayam (pilihan citarasa - udang/daging/sotong)",
+        "Masukkan 1 sudu cili mesin.",
+        "Masukkan 1-2 cawan air.",
+        "Apabila air sudah mendidh, masukkan 1 sudu kicap manis dan sos cili.",
+        "Masukkan maggi yang telah ditapiskan air.",
+        "Masukkan cili padi dan daun sawi."
+      ],
+      "created_at": "2025-01-05T19:43:57.815Z",
+      "updated_at": "2025-01-05T19:43:57.815Z"
+    }
+  },
+  {
+    "model": "masak_masak.langkah",
+    "pk": 16,
+    "fields": {
+      "resepi": 8,
+      "title": null,
+      "description": [
+        "Potong bawang putih (cincang kasar), bawang holand, cili padi dan daun bawang.",
+        "Perap ayam dengan tepung jagung, sos tiram dan kicap cair. Perap dalam anggaran masa 10 minit.",
+        "Panaskan miyak kemudian tumis bawang holand kemudian bawang putih.",
+        "Bila bawang putih dah perang dan bawang holand dah lembut, angkat dan ketepikan.",
+        "Dalam minyak yang sama, goreng ayam.",
+        "Bila ayam sedikit garing, masukkan sos tiram, lada sulah dan air.",
+        "Bila ayam dah hampir masak, masukkan cili padi, kicap manis dan daun bawang.",
+        "Tambah air bancuhan tepung jagung.",
+        "Tambah garam dan gula secukup rasa.",
+        "Masukkan balik bawang goreng tadi dan kacau sekata."
+      ],
+      "created_at": "2025-01-18T12:48:06.706Z",
+      "updated_at": "2025-01-18T12:48:06.706Z"
     }
   }
 ]
